@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prueba Rápida — Conecta Empleo</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background-color: #F4F6F9;
+      color: #0F172A;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 1rem;
+    }
+    .card {
+      background: #FFFFFF;
+      border-top: 6px solid #1E3A5F;
+      border-radius: 12px;
+      padding: 2rem;
+      max-width: 440px;
+      width: 100%;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    h1 {
+      color: #1E3A5F;
+      margin-top: 0;
+    }
+    button {
+      background-color: #D97706;
+      color: #FFFFFF;
+      border: none;
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 1rem;
+    }
+    button:hover {
+      background-color: #B45309;
+    }
+    #msg {
+      margin-top: 1rem;
+      font-weight: 600;
+      color: #047857;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>✅ ¡GitHub Pages Funciona!</h1>
+    <p>Página de prueba rápida desplegada correctamente.</p>
+    <button onclick="document.getElementById('msg').textContent = '🎉 Botón funcionando en vivo'">
+      Probar interacción
+    </button>
+    <p id="msg"></p>
+  </div>
+</body>
+</html>
